@@ -3,7 +3,7 @@
 A real-time win probability model for live NHL games, built and live-tested during the 2026 Stanley Cup Playoffs.
 
 **Result:** across 35 moments in a Stanley Cup Final game, the model averaged within 4 percentage points of FanDuel's implied odds.
-
+![Model vs. FanDuel win probability in Stanley Cup Final Game 6](nhl-chart-navy-gold.png)
 ## What
 
 Given a live NHL game, this model estimates the probability that each team wins, based on the current score and the time remaining. It also pulls live FanDuel odds through The Odds API, so you can compare the model with the betting market as the game goes on.
@@ -26,7 +26,7 @@ While a game is live, this repeats every three minutes. The scoring rates stay f
 
 ### CAR @ VGK: June 14, 2026 (Stanley Cup Final)
 
-Carolina won. The model opened with CAR at about 46%, jumped to 62% after an early CAR goal, and followed FanDuel's movement for the rest of the game.
+Carolina won. The model opened with CAR at about 46%, jumped to 62% after an early CAR goal, and followed FanDuel's movement for the rest of the game. The chart above shows 54% and 69% at those points because it splits the chance of a tie evenly between the teams.
 
 | | |
 |---|---|
